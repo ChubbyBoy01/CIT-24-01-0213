@@ -53,3 +53,10 @@ Stopping app ...
 
 ./remove-app.sh
 Removed app.
+
+
+
+## Sources
+- Flask documentation: https://flask.palletsprojects.com
+- PostgreSQL Docker image: https://hub.docker.com/_/postgres
+- Python psycopg2 library: https://pypi.org/project/psycopg2/
